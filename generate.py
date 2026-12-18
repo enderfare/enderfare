@@ -68,17 +68,27 @@ def fetch_user_data() -> dict[str, str]:
 
     search = requests.get(
         "https://api.github.com/search/commits",
-        params={"q": f"author:{USER}", "per_page": 1},
+        params={
+            "q": f"author:{USER}",
+            "sort": "committer-date",
+            "order": "desc",
+            "per_page": 1,
+        },
         headers=HEADERS,
         timeout=30,
     )
     search.raise_for_status()
-    commits = search.json()["total_count"]
+    search = search.json()
+    commits = search["total_count"]
+    last_commit_date = datetime.fromisoformat(
+        search["items"][0]["commit"]["committer"]["date"].replace("Z", "+00:00")
+    )
 
     return {
         "commits": f"{commits:,}",
         "followers": f"{user['followers']:,}",
         "repos": f"{user['public_repos']:,}",
+        "last_commit": last_commit_date.strftime("%d %b %Y"),
     }
 
 

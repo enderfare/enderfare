@@ -55,6 +55,10 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=age&message={age}&color=2347cc&style=flat-square" alt="age" />
 </p>
 
+<p align="center">
+  <samp>last committed on {last_commit}</samp>
+</p>
+
 <!-- Enable after connecting WakaTime: replace YOUR_WAKATIME_USER_ID with the id from https://wakatime.com/settings/account
 <p align="center">
   <a href="https://wakatime.com/@YOUR_WAKATIME_USER_ID"><img src="https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg?style=flat-square" alt="wakatime" /></a>
