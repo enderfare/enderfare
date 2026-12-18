@@ -1,7 +1,7 @@
 ```ansi
-[{accent_ansi}mender@github:~$ whoami[0m
+[92mender@github[0m:[94m~[0m$ [{accent_ansi}mwhoami[0m
 ender — spanish developer
-[{accent_ansi}mender@github:~$ cat readme.md[0m
+[92mender@github[0m:[94m~[0m$ [{accent_ansi}mcat readme.md[0m
 ```
 
 <p align="center">
