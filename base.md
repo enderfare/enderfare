@@ -66,20 +66,18 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>last committed on {last_commit}</samp><br/>
-  <a href="https://github.com/{last_commit_repo}"><img src="https://img.shields.io/static/v1?label=&message={last_commit_repo}&color={accent}&style=flat-square" alt="last commit repo" /></a>
+  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
 </p>
 
 <p align="center">
   <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-{accent}.svg?style=flat-square" alt="email me" /></a>
 </p>
 
-<p align="center">
-  <samp>look inspired by</samp><br/>
-  <a href="https://github.com/Sigmanificient"><img src="https://img.shields.io/static/v1?label=&message=%40Sigmanificient&color={accent}&style=flat-square" alt="inspired by Sigmanificient" /></a>
-</p>
-
 ```ansi
 [{accent_ansi}m$ ps aux | grep dreams[0m
 ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
 ```
+
+<p align="right">
+  <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
+</p>

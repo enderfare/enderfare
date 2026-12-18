@@ -66,20 +66,18 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>last committed on 18 Dec 2026</samp><br/>
-  <a href="https://github.com/enderfare/jellyfin-organizer"><img src="https://img.shields.io/static/v1?label=&message=enderfare/jellyfin-organizer&color=A371F7&style=flat-square" alt="last commit repo" /></a>
+  <samp>last committed on 18 Dec 2026 in <a href="https://github.com/enderfare/jellyfin-organizer">enderfare/jellyfin-organizer</a></samp>
 </p>
 
 <p align="center">
   <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-A371F7.svg?style=flat-square" alt="email me" /></a>
 </p>
 
-<p align="center">
-  <samp>look inspired by</samp><br/>
-  <a href="https://github.com/Sigmanificient"><img src="https://img.shields.io/static/v1?label=&message=%40Sigmanificient&color=A371F7&style=flat-square" alt="inspired by Sigmanificient" /></a>
-</p>
-
 ```ansi
 [95m$ ps aux | grep dreams[0m
 ender  1  99.9  [95mmaking worlds with code…[0m
 ```
+
+<p align="right">
+  <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
+</p>
