@@ -35,7 +35,7 @@ $ cat readme.md
 &:zig
 </p>
 
-# Hello, World!
+# <img src="assets/img/nil.png" width="32px" align="top" /> Hello, World!
 
 I'm a Spanish developer who started coding at 14.
 
@@ -47,8 +47,12 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 
 <p align="center">
   <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color=2347cc&style=flat-square" alt="commits" />
+  <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color=2347cc&style=flat-square" alt="prs" />
+  <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color=2347cc&style=flat-square" alt="issues" />
+  <img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color=2347cc&style=flat-square" alt="reviews" />
   <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color=2347cc&style=flat-square" alt="followers" />
   <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color=2347cc&style=flat-square" alt="public repos" />
+  <img src="https://img.shields.io/static/v1?label=age&message={age}&color=2347cc&style=flat-square" alt="age" />
 </p>
 
 <!-- Enable after connecting WakaTime: replace YOUR_WAKATIME_USER_ID with the id from https://wakatime.com/settings/account
