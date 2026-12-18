@@ -35,7 +35,7 @@ $ cat readme.md
 &:zig
 </p>
 
-<p align="center">
+<p align="left">
   <img src="assets/img/nil.png" width="200px" alt="enderfare" />
 </p>
 
