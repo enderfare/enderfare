@@ -78,6 +78,11 @@ ender  1  99.9  [95mmaking worlds with code…[0m
   <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
 </p>
 
+```ansi
+[95mender@github:~$ logout[0m
+Connection to github.com closed.
+```
+
 <p align="right">
   <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
 </p>
