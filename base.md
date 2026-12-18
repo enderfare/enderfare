@@ -51,7 +51,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color=A371F7&style=flat-square" alt="issues" />
   <img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color=A371F7&style=flat-square" alt="reviews" />
-  <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://wakatime.com/badge/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square" alt="wakatime" /></a>
+  <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color=A371F7" alt="wakatime" /></a>
 </p>
 
 <p align="center">
