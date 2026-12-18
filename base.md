@@ -69,3 +69,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 <p align="center">
   <a href="mailto:ender.fare.md@gmail.com"><samp>✉ ender.fare.md@gmail.com</samp></a>
 </p>
+
+<p align="center">
+  <samp>$ ps aux | grep dreams</samp><br/>
+  <samp>ender  1  99.9  making worlds with code…</samp>
+</p>
