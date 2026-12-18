@@ -32,8 +32,6 @@ ender — spanish developer
 
 <p align="center"><samp>$ want to learn</samp></p>
 
----
-
 <p align="center">
   &:c
   &:rust
@@ -54,8 +52,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 
 <p align="center"><samp>$ activity</samp></p>
 
----
-
 <p align="center">
   <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color={accent}&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color={accent}&style=flat-square" alt="prs" />
@@ -67,8 +63,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 ---
 
 <p align="center"><samp>$ profile</samp></p>
-
----
 
 <p align="center">
   <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color={accent}&style=flat-square" alt="followers" />
