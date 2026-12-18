@@ -29,12 +29,7 @@ ender — spanish developer
 </p>
 
 <p align="center">
-  <samp>$ want to learn</samp>
-</p>
-
----
-
-<p align="center">
+  <samp>───── $ want to learn ─────</samp><br/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="24" height="24" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="24" height="24" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
@@ -51,12 +46,7 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
 <p align="center">
-  <samp>$ activity</samp>
-</p>
-
----
-
-<p align="center">
+  <samp>───── $ activity ─────</samp><br/>
   <img src="https://img.shields.io/static/v1?label=commits&message=170&color=A371F7&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
@@ -65,12 +55,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>$ profile</samp>
-</p>
-
----
-
-<p align="center">
+  <samp>───── $ profile ─────</samp><br/>
   <img src="https://img.shields.io/static/v1?label=followers&message=2&color=A371F7&style=flat-square" alt="followers" />
   <img src="https://img.shields.io/static/v1?label=public%20repos&message=13&color=A371F7&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
