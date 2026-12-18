@@ -29,10 +29,10 @@ ender — spanish developer
 </p>
 
 <p align="center">
-<samp>👀 want to learn:</samp><br/>
-&:c
-&:rust
-&:zig
+  <img src="https://img.shields.io/badge/%F0%9F%91%80%20want%20to%20learn-A371F7.svg?style=flat-square" alt="want to learn" /><br/>
+  &:c
+  &:rust
+  &:zig
 </p>
 
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
