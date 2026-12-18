@@ -48,6 +48,10 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
+<p align="center">
+  <samp>last committed on 18 Dec 2026 in <a href="https://github.com/enderfare/jellyfin-organizer">enderfare/jellyfin-organizer</a></samp>
+</p>
+
 ---
 
 <p align="center"><samp>$ activity</samp></p>
@@ -69,14 +73,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=public%20repos&message=13&color=A371F7&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
   <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
-</p>
-
-<p align="center">
-  <samp>last committed on 18 Dec 2026 in <a href="https://github.com/enderfare/jellyfin-organizer">enderfare/jellyfin-organizer</a></samp>
-</p>
-
-<p align="center">
-  <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-A371F7.svg?style=flat-square" alt="email me" /></a>
 </p>
 
 ```ansi

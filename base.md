@@ -48,6 +48,10 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
+<p align="center">
+  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
+</p>
+
 ---
 
 <p align="center"><samp>$ activity</samp></p>
@@ -69,14 +73,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color={accent}&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color={accent}&style=flat-square&label=views" alt="views" />
   <img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" />
-</p>
-
-<p align="center">
-  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
-</p>
-
-<p align="center">
-  <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-{accent}.svg?style=flat-square" alt="email me" /></a>
 </p>
 
 ```ansi
