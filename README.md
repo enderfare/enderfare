@@ -79,6 +79,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
 </p>
 
+---
+
 ```coffeescript
 >>> session.logout()
 'Connection to github.com closed.'
