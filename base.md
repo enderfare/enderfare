@@ -8,6 +8,8 @@ ender — spanish developer
 [{accent_ansi}m$ cat readme.md[0m
 ```
 
+---
+
 <p align="center">
 &:java
 &:python
@@ -38,6 +40,8 @@ ender — spanish developer
   &:zig
 </p>
 
+---
+
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
 
 I'm a Spanish developer who started coding at 14.
@@ -48,9 +52,10 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-<p align="center">
-  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
-</p>
+```ansi
+[{accent_ansi}m$ git log -1[0m
+{last_commit} in {last_commit_repo}
+```
 
 ---
 

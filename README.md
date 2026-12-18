@@ -8,6 +8,8 @@ ender — spanish developer
 [95m$ cat readme.md[0m
 ```
 
+---
+
 <p align="center">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="24" height="24" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="24" height="24" />
@@ -38,6 +40,8 @@ ender — spanish developer
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
 </p>
 
+---
+
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
 
 I'm a Spanish developer who started coding at 14.
@@ -48,9 +52,10 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-<p align="center">
-  <samp>last committed on 18 Dec 2026 in <a href="https://github.com/enderfare/jellyfin-organizer">enderfare/jellyfin-organizer</a></samp>
-</p>
+```ansi
+[95m$ git log -1[0m
+18 Dec 2026 in enderfare/jellyfin-organizer
+```
 
 ---
 
