@@ -5,10 +5,6 @@
 >>> user.readme.cat()
 ```
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
-</p>
-
 ---
 
 <p align="center">
@@ -40,6 +36,10 @@
 </p>
 
 ---
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
+</p>
 
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
 
