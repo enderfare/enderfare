@@ -3,9 +3,9 @@
 </p>
 
 ```ansi
-[{accent_ansi}m$ whoami[0m
+[{accent_ansi}mender@github:~$ whoami[0m
 ender — spanish developer
-[{accent_ansi}m$ cat readme.md[0m
+[{accent_ansi}mender@github:~$ cat readme.md[0m
 ```
 
 ---
@@ -38,6 +38,12 @@ ender — spanish developer
   &:zig
 </p>
 
+```ansi
+[{accent_ansi}mender@github:~$ cat todo.txt[0m
+[ ] master c, rust, zig
+[x] make worlds with code
+```
+
 ---
 
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
@@ -51,8 +57,13 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
 ```ansi
-[{accent_ansi}m$ git log -1[0m
+[{accent_ansi}mender@github:~$ git log -1[0m
 {last_commit} in {last_commit_repo}
+```
+
+```ansi
+[{accent_ansi}mender@github:~$ ps aux | grep dreams[0m
+ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
 ```
 
 ---
@@ -75,13 +86,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://komarev.com/ghpvc/?username=enderfare&color={accent}&style=flat-square&label=views" alt="views" />
   <img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" />
 </p>
-
----
-
-```ansi
-[{accent_ansi}m$ ps aux | grep dreams[0m
-ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
-```
 
 <p align="right">
   <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
