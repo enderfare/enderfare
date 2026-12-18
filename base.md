@@ -9,10 +9,6 @@ $ cat readme.md
 ```
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=enderfare&color=2347cc&style=flat-square&label=views" alt="views" />
-</p>
-
-<p align="center">
 &:java
 &:python
 &:typescript
@@ -50,13 +46,14 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color=2347cc&style=flat-square" alt="commits" />
-  <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color=2347cc&style=flat-square" alt="prs" />
-  <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color=2347cc&style=flat-square" alt="issues" />
-  <img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color=2347cc&style=flat-square" alt="reviews" />
-  <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color=2347cc&style=flat-square" alt="followers" />
-  <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color=2347cc&style=flat-square" alt="public repos" />
-  <img src="https://img.shields.io/static/v1?label=age&message={age}&color=2347cc&style=flat-square" alt="age" />
+  <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color=A371F7&style=flat-square" alt="commits" />
+  <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color=A371F7&style=flat-square" alt="prs" />
+  <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color=A371F7&style=flat-square" alt="issues" />
+  <img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color=A371F7&style=flat-square" alt="reviews" />
+  <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color=A371F7&style=flat-square" alt="followers" />
+  <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color=A371F7&style=flat-square" alt="public repos" />
+  <img src="https://img.shields.io/static/v1?label=age&message={age}&color=A371F7&style=flat-square" alt="age" />
+  <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
 </p>
 
 <p align="center">
