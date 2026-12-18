@@ -58,24 +58,23 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 
 ---
 
-<p align="center"><samp>$ activity</samp></p>
-
-<p align="center">
-  <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color={accent}&style=flat-square" alt="commits" />
-  <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color={accent}&style=flat-square" alt="prs" />
-  <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color={accent}&style=flat-square" alt="issues" />
-  <img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color={accent}&style=flat-square" alt="reviews" />
-  <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color={accent}" alt="wakatime" /></a>
-</p>
-
-<p align="center"><samp>$ profile</samp></p>
-
-<p align="center">
-  <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color={accent}&style=flat-square" alt="followers" />
-  <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color={accent}&style=flat-square" alt="public repos" />
-  <img src="https://komarev.com/ghpvc/?username=enderfare&color={accent}&style=flat-square&label=views" alt="views" />
-  <img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" />
-</p>
+<table align="center">
+  <tr><th colspan="5"><samp>$ activity</samp></th></tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=commits&message={commits}&color={accent}&style=flat-square" alt="commits" /></td>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=prs&message={prs}&color={accent}&style=flat-square" alt="prs" /></td>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=issues&message={issues}&color={accent}&style=flat-square" alt="issues" /></td>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=reviews&message={reviews}&color={accent}&style=flat-square" alt="reviews" /></td>
+    <td align="center"><a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color={accent}" alt="wakatime" /></a></td>
+  </tr>
+  <tr><th colspan="4"><samp>$ profile</samp></th></tr>
+  <tr>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=followers&message={followers}&color={accent}&style=flat-square" alt="followers" /></td>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color={accent}&style=flat-square" alt="public repos" /></td>
+    <td align="center"><img src="https://komarev.com/ghpvc/?username=enderfare&color={accent}&style=flat-square&label=views" alt="views" /></td>
+    <td align="center"><img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" /></td>
+  </tr>
+</table>
 
 ---
 
