@@ -1,12 +1,12 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color={accent}&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
-</p>
-
 ```ansi
 [{accent_ansi}mender@github:~$ whoami[0m
 ender — spanish developer
 [{accent_ansi}mender@github:~$ cat readme.md[0m
 ```
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color={accent}&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
+</p>
 
 ---
 
