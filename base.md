@@ -56,7 +56,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>last committed on {last_commit}</samp>
+  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
 </p>
 
 <!-- Enable after connecting WakaTime: replace YOUR_WAKATIME_USER_ID with the id from https://wakatime.com/settings/account

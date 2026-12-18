@@ -89,6 +89,7 @@ def fetch_user_data() -> dict[str, str]:
         "followers": f"{user['followers']:,}",
         "repos": f"{user['public_repos']:,}",
         "last_commit": last_commit_date.strftime("%d %b %Y"),
+        "last_commit_repo": search["items"][0]["repository"]["full_name"],
     }
 
 
