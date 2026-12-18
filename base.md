@@ -1,7 +1,8 @@
-```ansi
-[92mender@github[0m:[94m~[0m$ [{accent_ansi}mwhoami[0m
-ender — spanish developer
-[92mender@github[0m:[94m~[0m$ [{accent_ansi}mcat readme.md[0m
+```python
+>>> user = github.User("enderfare")
+>>> user.whoami()
+'ender — spanish developer'
+>>> user.readme.cat()
 ```
 
 <p align="center">
