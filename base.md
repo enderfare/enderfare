@@ -66,7 +66,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
+  <samp>last committed on {last_commit}</samp><br/>
+  <a href="https://github.com/{last_commit_repo}"><img src="https://img.shields.io/static/v1?label=&message={last_commit_repo}&color={accent}&style=flat-square" alt="last commit repo" /></a>
 </p>
 
 <p align="center">
@@ -74,7 +75,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
+  <samp>look inspired by</samp><br/>
+  <a href="https://github.com/Sigmanificient"><img src="https://img.shields.io/static/v1?label=&message=%40Sigmanificient&color={accent}&style=flat-square" alt="inspired by Sigmanificient" /></a>
 </p>
 
 ```ansi

@@ -66,7 +66,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>last committed on 18 Dec 2026 in <a href="https://github.com/enderfare/jellyfin-organizer">enderfare/jellyfin-organizer</a></samp>
+  <samp>last committed on 18 Dec 2026</samp><br/>
+  <a href="https://github.com/enderfare/jellyfin-organizer"><img src="https://img.shields.io/static/v1?label=&message=enderfare/jellyfin-organizer&color=A371F7&style=flat-square" alt="last commit repo" /></a>
 </p>
 
 <p align="center">
@@ -74,7 +75,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
+  <samp>look inspired by</samp><br/>
+  <a href="https://github.com/Sigmanificient"><img src="https://img.shields.io/static/v1?label=&message=%40Sigmanificient&color=A371F7&style=flat-square" alt="inspired by Sigmanificient" /></a>
 </p>
 
 ```ansi
