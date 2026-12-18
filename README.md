@@ -51,11 +51,11 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-```ansi
-[95mender@github:~$ git log -1[0m
-18 Dec 2026 in enderfare/jellyfin-organizer
-[95mender@github:~$ ps aux | grep dreams[0m
-ender  1  99.9  [95mmaking worlds with code…[0m
+```coffeescript
+>>> git.log(-1)
+'18 Dec 2026 in enderfare/jellyfin-organizer'
+>>> ps.aux("grep dreams")
+'ender  1  99.9  making worlds with code…'
 ```
 
 ---
@@ -79,9 +79,9 @@ ender  1  99.9  [95mmaking worlds with code…[0m
   <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
 </p>
 
-```ansi
-[95mender@github:~$ logout[0m
-Connection to github.com closed.
+```coffeescript
+>>> session.logout()
+'Connection to github.com closed.'
 ```
 
 <p align="right">

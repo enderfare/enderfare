@@ -51,11 +51,11 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-```ansi
-[{accent_ansi}mender@github:~$ git log -1[0m
-{last_commit} in {last_commit_repo}
-[{accent_ansi}mender@github:~$ ps aux | grep dreams[0m
-ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
+```coffeescript
+>>> git.log(-1)
+'{last_commit} in {last_commit_repo}'
+>>> ps.aux("grep dreams")
+'ender  1  99.9  making worlds with code…'
 ```
 
 ---
@@ -79,9 +79,9 @@ ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
   <img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" />
 </p>
 
-```ansi
-[{accent_ansi}mender@github:~$ logout[0m
-Connection to github.com closed.
+```coffeescript
+>>> session.logout()
+'Connection to github.com closed.'
 ```
 
 <p align="right">

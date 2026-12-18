@@ -9,7 +9,6 @@ USER = "enderfare"
 DATE_OF_BIRTH: datetime | None = datetime(year=2004, month=8, day=22)
 
 ACCENT = "A371F7"
-ACCENT_ANSI = "95"
 
 HEADERS = {"Accept": "application/vnd.github+json"}
 
@@ -107,9 +106,7 @@ def generate_icons(text: str) -> str:
 
 def generate_readme(data: dict[str, str]) -> None:
     base = Path("base.md").read_text()
-    rendered = generate_icons(base).format(
-        **data, accent=ACCENT, accent_ansi=ACCENT_ANSI
-    )
+    rendered = generate_icons(base).format(**data, accent=ACCENT)
     rendered = re.sub(
         r"^\s*<img [^>]*message=&[^>]*/>[^\S\n]*\n",
         "",
