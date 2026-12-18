@@ -35,11 +35,7 @@ $ cat readme.md
 &:zig
 </p>
 
-<p align="left">
-  <img src="assets/img/nil.png" width="200px" alt="enderfare" />
-</p>
-
-# Hello, World!
+# <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
 
 I'm a Spanish developer who started coding at 14.
 
