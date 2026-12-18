@@ -38,12 +38,6 @@ ender — spanish developer
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
 </p>
 
-```ansi
-[95mender@github:~$ cat todo.txt[0m
-[ ] master c, rust, zig
-[x] make worlds with code
-```
-
 ---
 
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
@@ -59,9 +53,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 ```ansi
 [95mender@github:~$ git log -1[0m
 18 Dec 2026 in enderfare/jellyfin-organizer
-```
-
-```ansi
 [95mender@github:~$ ps aux | grep dreams[0m
 ender  1  99.9  [95mmaking worlds with code…[0m
 ```

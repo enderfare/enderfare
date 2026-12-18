@@ -38,12 +38,6 @@ ender — spanish developer
   &:zig
 </p>
 
-```ansi
-[{accent_ansi}mender@github:~$ cat todo.txt[0m
-[ ] master c, rust, zig
-[x] make worlds with code
-```
-
 ---
 
 # <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
@@ -59,9 +53,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 ```ansi
 [{accent_ansi}mender@github:~$ git log -1[0m
 {last_commit} in {last_commit_repo}
-```
-
-```ansi
 [{accent_ansi}mender@github:~$ ps aux | grep dreams[0m
 ender  1  99.9  [{accent_ansi}mmaking worlds with code…[0m
 ```
