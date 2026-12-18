@@ -28,8 +28,9 @@ ender — spanish developer
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="24" height="24" />
 </p>
 
+<h2 align="center"><samp>$ want to learn</samp></h2>
+
 <p align="center">
-  <samp>───── $ want to learn ─────</samp><br/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="24" height="24" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="24" height="24" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
@@ -45,8 +46,9 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
+<h2 align="center"><samp>$ activity</samp></h2>
+
 <p align="center">
-  <samp>───── $ activity ─────</samp><br/>
   <img src="https://img.shields.io/static/v1?label=commits&message=170&color=A371F7&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
@@ -54,8 +56,9 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color=A371F7" alt="wakatime" /></a>
 </p>
 
+<h2 align="center"><samp>$ profile</samp></h2>
+
 <p align="center">
-  <samp>───── $ profile ─────</samp><br/>
   <img src="https://img.shields.io/static/v1?label=followers&message=2&color=A371F7&style=flat-square" alt="followers" />
   <img src="https://img.shields.io/static/v1?label=public%20repos&message=13&color=A371F7&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
