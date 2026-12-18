@@ -38,7 +38,7 @@
 ---
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color={accent}&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
+  <img src="assets/img/icon.jpg" width="32px" align="top" /> <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color={accent}&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
 </p>
 
 I'm a Spanish developer who started coding at 14.
