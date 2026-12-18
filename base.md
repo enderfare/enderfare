@@ -74,7 +74,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color={accent}&style=flat-square" alt="followers" />
   <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color={accent}&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color={accent}&style=flat-square&label=views" alt="views" />
-  <img src="https://count.getloli.com/get/@:enderfare-views?name=enderfare-views&theme=gelbooru&padding=6&offset=0&align=top&scale=1.3&pixelated=1&darkmode=auto" alt="profile views" />
+  <img src="https://hit.yhype.me/github/profile?user_id=135335132" alt="profile hits" />
   <img src="https://img.shields.io/static/v1?label=age&message={age}&color={accent}&style=flat-square" alt="age" />
 </p>
 
