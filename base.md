@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=2347CC&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
+  <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
 </p>
 
 ```bash
