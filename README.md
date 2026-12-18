@@ -30,8 +30,6 @@ ender — spanish developer
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="24" height="24" />
 </p>
 
----
-
 <p align="center"><samp>$ want to learn</samp></p>
 
 <p align="center">
