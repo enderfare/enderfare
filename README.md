@@ -69,8 +69,6 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color=A371F7" alt="wakatime" /></a>
 </p>
 
----
-
 <p align="center"><samp>$ profile</samp></p>
 
 <p align="center">
@@ -79,6 +77,8 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
   <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
 </p>
+
+---
 
 ```ansi
 [95m$ ps aux | grep dreams[0m
