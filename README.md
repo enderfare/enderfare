@@ -1,27 +1,90 @@
-<h1 align="center">Hi 👋, I'm Ender</h1>
-<h3 align="center">A passionate fullstack developer from Spain</h3>
+```coffeescript
+>>> user = github.User("enderfare")
+>>> user.whoami()
+'ender — spanish developer'
+>>> user.readme.cat()
+```
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=enderfare&label=Profile%20views&color=0e75b6&style=flat" alt="enderfare" /> </p>
+---
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy-fork-two.vercel.app/?username=enderfare&theme=dracula" alt="enderfare" /></a> </p>
-
-- 🔭 I’m currently working on my website.
-
-- 👨‍💻 All of my projects are available at [Github](Github)
-
-- 💬 Ask me about **angular, odoo, typescript, nix**
-
-- 📫 How to reach me **ender.fare.md@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nixos/nixos-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="24" height="24" />
+<img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="24" height="24" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="24" height="24" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nim-lang.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/nim-lang/nim-lang-icon.svg" alt="nim" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<p align="center"><samp>$ want to learn</samp></p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=enderfare&show_icons=true&locale=en&layout=compact" alt="enderfare" /></p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="24" height="24" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="24" height="24" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=enderfare&show_icons=true&locale=en" alt="enderfare" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=enderfare&theme=dracula" alt="enderfare" /></p>
+<p align="center">
+  <img src="assets/img/icon.jpg" width="32px" align="top" /> <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
+</p>
+
+I'm a Spanish developer who started coding at 14.
+
+My specialty is **Java, Python and TypeScript**. I like looking into low-level stuff — I haven't written code in those languages yet, but I want to someday.
+
+Right now I'm not coding much — I'm taking some time to catch up, and poking at whatever catches my curiosity along the way.
+
+Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
+
+```coffeescript
+>>> git.log(-1)
+'18 Dec 2026 in enderfare/jellyfin-organizer'
+>>> ps.aux("grep dreams")
+'ender  1  99.9  making worlds with code…'
+```
+
+---
+
+<p align="center"><samp>$ activity</samp></p>
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=commits&message=170&color=A371F7&style=flat-square" alt="commits" />
+  <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
+  <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
+  <img src="https://img.shields.io/static/v1?label=reviews&message=0&color=A371F7&style=flat-square" alt="reviews" />
+  <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://img.shields.io/wakatime/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square&color=A371F7" alt="wakatime" /></a>
+</p>
+
+<p align="center"><samp>$ profile</samp></p>
+
+<p align="center">
+  <img src="https://img.shields.io/static/v1?label=followers&message=2&color=A371F7&style=flat-square" alt="followers" />
+  <img src="https://img.shields.io/static/v1?label=public%20repos&message=13&color=A371F7&style=flat-square" alt="public repos" />
+  <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
+  <img src="https://hit.yhype.me/github/profile?user_id=135335132" alt="profile hits" />
+  <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
+</p>
+
+---
+
+```coffeescript
+>>> session.logout()
+'Connection to github.com closed.'
+```
+
+<p align="right">
+  <samp>look inspired by <a href="https://github.com/Sigmanificient">@Sigmanificient</a></samp>
+</p>
