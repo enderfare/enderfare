@@ -1,4 +1,5 @@
 import os
+import re
 from pathlib import Path
 
 import requests
@@ -6,6 +7,22 @@ import requests
 USER = "enderfare"
 
 HEADERS = {"Accept": "application/vnd.github+json"}
+
+ICON_BASE = "https://raw.githubusercontent.com/devicons/devicon/master/icons"
+ICON_OVERRIDES = {
+    "cpp": f"{ICON_BASE}/cplusplus/cplusplus-original.svg",
+    "git": "https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg",
+}
+ICON_MATCH = r"&:([\w-]+)"
+
+
+def generate_icons(text: str) -> str:
+    def replace(match: re.Match) -> str:
+        name = match.group(1).lower()
+        src = ICON_OVERRIDES.get(name, f"{ICON_BASE}/{name}/{name}-original.svg")
+        return f'<img src="{src}" width="24" height="24" />'
+
+    return re.sub(ICON_MATCH, replace, text)
 
 
 def fetch_data() -> dict[str, str]:
@@ -39,7 +56,7 @@ def fetch_data() -> dict[str, str]:
 
 def generate_readme(data: dict[str, str]) -> None:
     base = Path("base.md").read_text()
-    Path("README.md").write_text(base.format(**data))
+    Path("README.md").write_text(generate_icons(base).format(**data))
 
 
 if __name__ == "__main__":
