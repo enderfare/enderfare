@@ -2,10 +2,10 @@
   <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
 </p>
 
-```bash
-$ whoami
+```ansi
+[95m$ whoami[0m
 ender — spanish developer
-$ cat readme.md
+[95m$ cat readme.md[0m
 ```
 
 <p align="center">
@@ -70,7 +70,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-A371F7.svg?style=flat-square" alt="email me" /></a>
 </p>
 
-<p align="center">
-  <samp>$ ps aux | grep dreams</samp><br/>
-  <samp>ender  1  99.9  making worlds with code…</samp>
-</p>
+```ansi
+[95m$ ps aux | grep dreams[0m
+ender  1  99.9  [95mmaking worlds with code…[0m
+```
