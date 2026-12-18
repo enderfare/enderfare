@@ -1,4 +1,4 @@
-```python
+```coffeescript
 >>> user = github.User("enderfare")
 >>> user.whoami()
 'ender — spanish developer'
