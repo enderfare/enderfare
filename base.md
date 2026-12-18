@@ -59,11 +59,9 @@ Know more about me by taking a look over my [repositories](https://github.com/en
   <samp>last committed on {last_commit} in <a href="https://github.com/{last_commit_repo}">{last_commit_repo}</a></samp>
 </p>
 
-<!-- Enable after connecting WakaTime: replace YOUR_WAKATIME_USER_ID with the id from https://wakatime.com/settings/account
 <p align="center">
-  <a href="https://wakatime.com/@YOUR_WAKATIME_USER_ID"><img src="https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg?style=flat-square" alt="wakatime" /></a>
+  <a href="https://wakatime.com/@fad5bbee-abc7-4d5b-bbc0-61895a8aa23f"><img src="https://wakatime.com/badge/user/fad5bbee-abc7-4d5b-bbc0-61895a8aa23f.svg?style=flat-square" alt="wakatime" /></a>
 </p>
--->
 
 <p align="center">
   <a href="mailto:ender.fare.md@gmail.com"><samp>✉ ender.fare.md@gmail.com</samp></a>
