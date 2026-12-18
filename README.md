@@ -41,8 +41,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=monospace&pause=1000&color=A371F7&center=true&vCenter=true&width=500&lines=A+developer+making+worlds+with+code." alt="A developer making worlds with code." />
 </p>
 
-# <img src="assets/img/icon.jpg" width="32px" align="top" /> Hello, World!
-
 I'm a Spanish developer who started coding at 14.
 
 My specialty is **Java, Python and TypeScript**. I like looking into low-level stuff — I haven't written code in those languages yet, but I want to someday.
