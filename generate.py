@@ -6,7 +6,7 @@ from pathlib import Path
 import requests
 
 USER = "enderfare"
-DATE_OF_BIRTH: datetime | None = None
+DATE_OF_BIRTH: datetime | None = datetime(year=2004, month=8, day=22)
 
 HEADERS = {"Accept": "application/vnd.github+json"}
 
