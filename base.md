@@ -46,7 +46,7 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
 <p align="center">
-  <samp>activity</samp><br/>
+  <img src="https://img.shields.io/badge/activity-A371F7.svg?style=flat-square" alt="activity" /><br/>
   <img src="https://img.shields.io/static/v1?label=commits&message={commits}&color=A371F7&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message={prs}&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message={issues}&color=A371F7&style=flat-square" alt="issues" />
@@ -55,7 +55,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <samp>profile</samp><br/>
+  <img src="https://img.shields.io/badge/profile-A371F7.svg?style=flat-square" alt="profile" /><br/>
   <img src="https://img.shields.io/static/v1?label=followers&message={followers}&color=A371F7&style=flat-square" alt="followers" />
   <img src="https://img.shields.io/static/v1?label=public%20repos&message={repos}&color=A371F7&style=flat-square" alt="public repos" />
   <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
@@ -67,7 +67,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 </p>
 
 <p align="center">
-  <a href="mailto:ender.fare.md@gmail.com"><samp>✉ ender.fare.md@gmail.com</samp></a>
+  <a href="mailto:ender.fare.md@gmail.com"><img src="https://img.shields.io/badge/%E2%9C%89%20email%20me-A371F7.svg?style=flat-square" alt="email me" /></a>
 </p>
 
 <p align="center">
