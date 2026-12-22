@@ -51,7 +51,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 
 ```coffeescript
 >>> git.log(-1)
-'18 Dec 2026 in enderfare/jellyfin-organizer'
+'01 Nov 2026 in enderfare/Anymalis'
 >>> ps.aux("grep dreams")
 'ender  1  99.9  making worlds with code…'
 ```
@@ -61,7 +61,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 <p align="center"><samp>$ activity</samp></p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=commits&message=170&color=A371F7&style=flat-square" alt="commits" />
+  <img src="https://img.shields.io/static/v1?label=commits&message=78&color=A371F7&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
   <img src="https://img.shields.io/static/v1?label=reviews&message=0&color=A371F7&style=flat-square" alt="reviews" />
