@@ -1,25 +1,15 @@
-VENV = venv
-V_BIN = $(VENV)/bin
-
+UV ?= uv
 
 all: update
 
-
-$(V_BIN)/python3:
-	python3 -m venv $(VENV)
-	$(V_BIN)/pip install -r requirements.txt
-
-
-update: $(V_BIN)/python3
-	$(V_BIN)/python3 generate.py
-
+# Generate the README using the uv-managed project environment.
+update:
+	$(UV) run python generate.py
 
 clean:
 	rm -f README.md
 
-
 fclean: clean
-	rm -rf venv
+	rm -rf .venv
 
-
-.PHONY: clean fclean update
+.PHONY: all clean fclean update
