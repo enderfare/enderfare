@@ -27,14 +27,6 @@
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="24" height="24" />
 </p>
 
-<p align="center"><samp>$ want to learn</samp></p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="24" height="24" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="24" height="24" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/zig/zig-original.svg" width="24" height="24" />
-</p>
-
 ---
 
 <p align="center">
