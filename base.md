@@ -1,12 +1,10 @@
 ```coffeescript
->>> user = github.User("enderfare")
->>> user.whoami()
-'ender — spanish developer'
->>> user.readme.cat()
+>>> git.log(-1)
+'{last_commit} in {last_commit_repo}'
+>>> ps.aux("grep dreams")
+'ender  1  99.9  making worlds with code…'
 ```
-
 ---
-
 <p align="center">
 &:java
 &:python
@@ -49,14 +47,7 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-```coffeescript
->>> git.log(-1)
-'{last_commit} in {last_commit_repo}'
->>> ps.aux("grep dreams")
-'ender  1  99.9  making worlds with code…'
-```
 
----
 
 <p align="center"><samp>$ activity</samp></p>
 
