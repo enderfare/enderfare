@@ -1,12 +1,10 @@
 ```coffeescript
->>> user = github.User("enderfare")
->>> user.whoami()
-'ender — spanish developer'
->>> user.readme.cat()
+>>> git.log(-1)
+'22 Dec 2026 in enderfare/enderfare'
+>>> ps.aux("grep dreams")
+'ender  1  99.9  making worlds with code…'
 ```
-
 ---
-
 <p align="center">
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="24" height="24" />
 <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="24" height="24" />
@@ -49,19 +47,12 @@ Right now I'm not coding much — I'm taking some time to catch up, and poking a
 
 Know more about me by taking a look over my [repositories](https://github.com/enderfare?tab=repositories) and projects.
 
-```coffeescript
->>> git.log(-1)
-'01 Nov 2026 in enderfare/Anymalis'
->>> ps.aux("grep dreams")
-'ender  1  99.9  making worlds with code…'
-```
 
----
 
 <p align="center"><samp>$ activity</samp></p>
 
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=commits&message=78&color=A371F7&style=flat-square" alt="commits" />
+  <img src="https://img.shields.io/static/v1?label=commits&message=81&color=A371F7&style=flat-square" alt="commits" />
   <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
   <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
   <img src="https://img.shields.io/static/v1?label=reviews&message=0&color=A371F7&style=flat-square" alt="reviews" />
