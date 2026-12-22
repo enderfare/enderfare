@@ -27,14 +27,6 @@
 &:sqlite
 </p>
 
-<p align="center"><samp>$ want to learn</samp></p>
-
-<p align="center">
-  &:c
-  &:rust
-  &:zig
-</p>
-
 ---
 
 <p align="center">
