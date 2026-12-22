@@ -1,0 +1,11 @@
+# Python / uv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# direnv
+.direnv/
+
+# Local environment variables
+.env
