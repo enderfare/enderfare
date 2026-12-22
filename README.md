@@ -44,7 +44,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 <p align="center"><samp>$ activity</samp></p>
 
 <p align="center">
-    <img src="https://img.shields.io/static/v1?label=commits&message=86&color=A371F7&style=flat-square" alt="commits" />
+    <img src="https://img.shields.io/static/v1?label=commits&message=87&color=A371F7&style=flat-square" alt="commits" />
     <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
     <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
     <img src="https://img.shields.io/static/v1?label=reviews&message=0&color=A371F7&style=flat-square" alt="reviews" />
