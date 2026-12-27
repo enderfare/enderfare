@@ -1,6 +1,6 @@
 ```coffeescript
 >>> git.log(-1)
-'22 Dec 2026 in enderfare/enderfare'
+'26 Dec 2026 in enderfare/my-homelab'
 >>> ps.aux("grep dreams")
 'ender  1  99.9  making worlds with code…'
 ```
@@ -44,7 +44,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 <p align="center"><samp>$ activity</samp></p>
 
 <p align="center">
-    <img src="https://img.shields.io/static/v1?label=commits&message=89&color=A371F7&style=flat-square" alt="commits" />
+    <img src="https://img.shields.io/static/v1?label=commits&message=90&color=A371F7&style=flat-square" alt="commits" />
     <img src="https://img.shields.io/static/v1?label=prs&message=3&color=A371F7&style=flat-square" alt="prs" />
     <img src="https://img.shields.io/static/v1?label=issues&message=8&color=A371F7&style=flat-square" alt="issues" />
     <img src="https://img.shields.io/static/v1?label=reviews&message=0&color=A371F7&style=flat-square" alt="reviews" />
@@ -56,7 +56,7 @@ Know more about me by taking a look over my [repositories](https://github.com/en
 
 <p align="center">
     <img src="https://img.shields.io/static/v1?label=followers&message=2&color=A371F7&style=flat-square" alt="followers" />
-    <img src="https://img.shields.io/static/v1?label=public%20repos&message=13&color=A371F7&style=flat-square" alt="public repos" />
+    <img src="https://img.shields.io/static/v1?label=public%20repos&message=14&color=A371F7&style=flat-square" alt="public repos" />
     <img src="https://komarev.com/ghpvc/?username=enderfare&color=A371F7&style=flat-square&label=views" alt="views" />
     <img src="https://hit.yhype.me/github/profile?user_id=135335132" alt="profile hits" />
     <img src="https://img.shields.io/static/v1?label=age&message=22&color=A371F7&style=flat-square" alt="age" />
